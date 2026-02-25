@@ -1,0 +1,4 @@
+#carpetas que se ignoran
+
+node_modules/
+dist/
